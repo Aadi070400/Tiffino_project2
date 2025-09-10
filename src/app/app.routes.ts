@@ -6,12 +6,12 @@ import { WelcomeScreenComponent } from './welcome-screen/welcome-screen.componen
 
 export const routes: Routes = [
   // Default route → Welcome screen
-  { path: 'welcome', component: WelcomeScreenComponent },
+  { path: '', component: WelcomeScreenComponent },
 
   { path: 'home', component: HomeComponent },
 
   // Login / Registration
-  { path: '', component: UserSignInComponent },
+  { path: 'login', component: UserSignInComponent },
 
   // Onboarding screen
   { path: 'onboarding', component: OnboardingComponent },
