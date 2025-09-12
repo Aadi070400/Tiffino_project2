@@ -3,6 +3,7 @@ import { HomeComponent } from './home/home.component';
 import { UserSignInComponent } from './registration/user-sign-in/user-sign-in.component';
 import { OnboardingComponent } from './onboarding/onboarding.component';
 import { WelcomeScreenComponent } from './welcome-screen/welcome-screen.component';
+import { NorthComponent } from './north/north.component';
 
 export const routes: Routes = [
   // Default route → Welcome screen
@@ -15,6 +16,11 @@ export const routes: Routes = [
 
   // Onboarding screen
   { path: 'onboarding', component: OnboardingComponent },
+  // Registration
+  { path: '', component: UserSignInComponent },
+
+  //North
+  { path: 'north', component: NorthComponent },
 
   // Redirect unknown paths
   { path: '**', redirectTo: '' },
